@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fourmizzz Stats</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+</head>
+<body>
+  <header>
+    <h1>Fourmizzz Stats</h1>
+    <label>Serveur
+      <select id="serveur">
+        <option value="2">Serveur 2</option>
+        <option value="5">Serveur 5</option>
+      </select>
+    </label>
+    <span id="etat"></span>
+  </header>
+
+  <nav>
+    <button id="onglet-joueur" class="actif">Joueur</button>
+    <button id="onglet-alliance">Alliance</button>
+  </nav>
+
+  <main>
+    <section id="vue-joueur">
+      <input id="recherche-joueur" type="search" placeholder="Pseudo du joueur…" autocomplete="off">
+      <ul id="suggestions-joueur" class="suggestions"></ul>
+      <div id="fiche-joueur"></div>
+    </section>
+
+    <section id="vue-alliance" hidden>
+      <input id="recherche-alliance" type="search" placeholder="Tag ou nom de l'alliance…" autocomplete="off">
+      <ul id="suggestions-alliance" class="suggestions"></ul>
+      <div id="fiche-alliance"></div>
+    </section>
+  </main>
+
+  <footer>
+    Données : API officielle des exports publics de Fourmizzz, un relevé par jour.
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
